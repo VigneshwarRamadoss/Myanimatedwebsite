@@ -1,0 +1,236 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base Cinematic Palette */
+    --bg0: #0B0B10;
+    /* True cinematic black */
+    --bg1: #121212;
+    /* Section base */
+    --text0: #ffffff;
+    /* High emphasis */
+    --text1: rgba(255, 255, 255, 0.72);
+    /* Medium emphasis */
+    --muted0: rgba(255, 255, 255, 0.52);
+    /* Low emphasis */
+    --muted1: rgba(255, 255, 255, 0.34);
+    /* Disabled/Faint */
+
+    /* Glass & Surfaces */
+    --surface0: rgba(255, 255, 255, 0.02);
+    --surface1: rgba(255, 255, 255, 0.04);
+    --surface2: rgba(255, 255, 255, 0.06);
+
+    /* Borders */
+    --border0: rgba(255, 255, 255, 0.06);
+    --border1: rgba(255, 255, 255, 0.12);
+
+    /* DEFAULT ACCENTS (Brand Violet) */
+    --accent: #A855F7;
+    --accent2: #7C3AED;
+    --glowFrom: rgba(168, 85, 247, 0.22);
+    --glowTo: rgba(124, 58, 237, 0.00);
+
+    /* Precomputed Alpha Tokens (fixes Tailwind var()/NN bug) */
+    --accent-5: rgba(168, 85, 247, 0.05);
+    --accent-10: rgba(168, 85, 247, 0.10);
+    --accent-15: rgba(168, 85, 247, 0.15);
+    --accent-20: rgba(168, 85, 247, 0.20);
+    --accent-30: rgba(168, 85, 247, 0.30);
+    --accent-40: rgba(168, 85, 247, 0.40);
+    --accent-50: rgba(168, 85, 247, 0.50);
+    --accent-60: rgba(168, 85, 247, 0.60);
+    --accent-80: rgba(168, 85, 247, 0.80);
+
+    --text0-6: rgba(255, 255, 255, 0.06);
+    --text0-8: rgba(255, 255, 255, 0.08);
+
+    --bg1-80: rgba(18, 18, 18, 0.80);
+    --bg1-60: rgba(18, 18, 18, 0.60);
+    /* Spacing Tokens */
+    --section-y: 120px;
+    /* Desktop section padding */
+    --section-y-compact: 80px;
+    /* Compact section padding */
+
+    --container-x: 3rem;
+    /* md:px-12 */
+
+    /* Design Tokens */
+    --r-card: 24px;
+    --r-button: 12px;
+    --r-chip: 999px;
+
+    /* Motion Tokens */
+    --ease-cinematic: cubic-bezier(0.2, 0, 0, 1);
+    --trans-soft: all 0.4s var(--ease-cinematic);
+    --trans-fast: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+
+    --gap-heading: 3.5rem;
+    /* 56px */
+    --gap-card: 1.5rem;
+    /* 24px */
+
+    /* Next.js defaults mapping */
+    --background: var(--bg1);
+    --foreground: var(--text0);
+  }
+
+  /* Mobile overrides - moved outside :root to prevent invalid nesting */
+  @media (max-width: 768px) {
+    :root {
+      --section-y: 80px;
+      --section-y-compact: 56px;
+      --container-x: 1.5rem;
+      /* px-6 */
+      --gap-heading: 2.5rem;
+    }
+  }
+
+}
+
+@layer utilities {
+
+  /* Utility Classes for Spacing System */
+  .section-py {
+    padding-top: var(--section-y);
+    padding-bottom: var(--section-y);
+  }
+
+  .section-py-compact {
+    padding-top: var(--section-y-compact);
+    padding-bottom: var(--section-y-compact);
+  }
+
+  /* Container consistent alignment */
+  .container-px {
+    padding-left: var(--container-x);
+    padding-right: var(--container-x);
+  }
+
+  /* Typography Utilities */
+  .text-label-sm {
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted1);
+  }
+
+  .text-label-md {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted0);
+  }
+
+  /* Interaction Helpers */
+  .button-press-scale {
+    transition: transform 0.1s var(--ease-cinematic);
+  }
+
+  .button-press-scale:active {
+    transform: scale(0.97);
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[color:var(--bg1)];
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .animate-gradient-fast {
+    animation: gradient-sweep 3s ease infinite;
+  }
+}
+
+@layer base {
+
+  /* --- SECTION ACCENT SCOPES --- */
+
+  /* Selected Work - Premium Violet */
+  section[data-accent="work"] {
+    --accent: #A855F7;
+    --accent2: #7C3AED;
+    --glowFrom: rgba(168, 85, 247, 0.22);
+    --glowTo: rgba(124, 58, 237, 0.00);
+  }
+
+  /* About Us - Warm Amber/Burnt */
+  section[data-accent="about"] {
+    --accent: #FB923C;
+    --accent2: #F97316;
+    --glowFrom: rgba(251, 146, 60, 0.20);
+    --glowTo: rgba(249, 115, 22, 0.00);
+  }
+
+  /* Services - Utility Cyan */
+  section[data-accent="services"] {
+    --accent: #22D3EE;
+    --accent2: #06B6D4;
+    --glowFrom: rgba(34, 211, 238, 0.18);
+    --glowTo: rgba(6, 182, 212, 0.00);
+  }
+
+  /* How I Work - Progression Magenta */
+  section[data-accent="process"] {
+    --accent: #D946EF;
+    --accent2: #A855F7;
+    --glowFrom: rgba(217, 70, 239, 0.18);
+    --glowTo: rgba(168, 85, 247, 0.00);
+  }
+
+  /* Skills - Tech Lime */
+  section[data-accent="skills"] {
+    --accent: #A3E635;
+    --accent2: #22C55E;
+    --glowFrom: rgba(163, 230, 53, 0.14);
+    --glowTo: rgba(34, 197, 94, 0.00);
+  }
+
+  /* Toolbox - Electric Blue */
+  section[data-accent="toolbox"] {
+    --accent: #60A5FA;
+    --accent2: #38BDF8;
+    --glowFrom: rgba(96, 165, 250, 0.16);
+    --glowTo: rgba(56, 189, 248, 0.00);
+  }
+
+  body {
+    color: var(--text0);
+    background: var(--bg1);
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  @keyframes gradient-sweep {
+    0% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}

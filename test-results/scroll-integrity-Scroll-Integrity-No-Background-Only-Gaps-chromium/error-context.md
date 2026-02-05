@@ -1,0 +1,262 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation "Primary navigation" [ref=e2]:
+    - generic [ref=e3]:
+      - link "Go to home" [ref=e4] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e7]: Vigneshwar R
+      - button "Toggle Menu" [ref=e9] [cursor=pointer]
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - heading "VICKY Full-Stack Developer & Product Designer" [level=1]:
+                    - generic:
+                      - generic: VICKY
+                      - generic:
+                        - generic: Full-Stack
+                        - generic: Developer
+                        - generic: "& Product Designer"
+                  - generic:
+                    - paragraph: Designing scalable UI systems and high-conversion flows for product-led SaaS.
+                    - button "Explore Work" [ref=e17] [cursor=pointer]:
+                      - generic [ref=e18]: Explore Work
+            - generic:
+              - generic: EXPLORE
+        - generic:
+          - heading "I build product-led SaaS experiences." [level=2]
+        - generic:
+          - heading "Bridging design and engineering." [level=2]
+    - generic [ref=e21]:
+      - generic [ref=e23]:
+        - generic:
+          - generic: Portfolio
+          - heading "Selected Work" [level=2]:
+            - text: Selected
+            - text: Work
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - img "Ground Water Management App" [ref=e28]
+            - generic [ref=e29]:
+              - generic [ref=e30]: Project 1
+              - heading "Ground Water Management App" [level=3] [ref=e31]
+              - paragraph [ref=e32]: Award-winning solution for real-time monitoring and managing groundwater levels.
+              - generic [ref=e33]:
+                - generic [ref=e34]: UI/UX
+                - generic [ref=e35]: Next.js
+                - generic [ref=e36]: Analytics
+              - link "Explore Case Study" [ref=e37] [cursor=pointer]:
+                - /url: "#"
+                - text: Explore Case Study
+          - generic [ref=e39]:
+            - img "SaaS Onboarding Redesign" [ref=e42]
+            - generic [ref=e43]:
+              - generic [ref=e44]: Project 2
+              - heading "SaaS Onboarding Redesign" [level=3] [ref=e45]
+              - paragraph [ref=e46]: Optimizing user flows to reach the 'aha' moment faster and drive higher conversion.
+              - generic [ref=e47]:
+                - generic [ref=e48]: Product Design
+                - generic [ref=e49]: Conversion
+                - generic [ref=e50]: Figma
+              - link "Explore Case Study" [ref=e51] [cursor=pointer]:
+                - /url: "#"
+                - text: Explore Case Study
+          - generic [ref=e53]:
+            - img "Live Operational Dashboard" [ref=e56]
+            - generic [ref=e57]:
+              - generic [ref=e58]: Project 3
+              - heading "Live Operational Dashboard" [level=3] [ref=e59]
+              - paragraph [ref=e60]: Real-time tracking and operational insights for high-frequency delivery systems.
+              - generic [ref=e61]:
+                - generic [ref=e62]: Web Architecture
+                - generic [ref=e63]: Real-time
+                - generic [ref=e64]: React
+              - link "Explore Case Study" [ref=e65] [cursor=pointer]:
+                - /url: "#"
+                - text: Explore Case Study
+          - generic [ref=e67]:
+            - img "Premium E-Commerce Experience" [ref=e70]
+            - generic [ref=e71]:
+              - generic [ref=e72]: Project 4
+              - heading "Premium E-Commerce Experience" [level=3] [ref=e73]
+              - paragraph [ref=e74]: High-performance storefront with a focus on cinematic interactions and conversion.
+              - generic [ref=e75]:
+                - generic [ref=e76]: Web Dev
+                - generic [ref=e77]: E-Commerce
+                - generic [ref=e78]: Motion
+              - link "Explore Case Study" [ref=e79] [cursor=pointer]:
+                - /url: "#"
+                - text: Explore Case Study
+      - generic [ref=e88]:
+        - generic:
+          - generic:
+            - img "Background"
+          - generic:
+            - img "Midground"
+          - generic:
+            - img "Foreground"
+        - generic [ref=e90]:
+          - heading "About Us" [level=2] [ref=e95]:
+            - generic [ref=e96]: About
+            - generic [ref=e97]: Us
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic [ref=e100]:
+                - generic [ref=e101]: "01"
+                - heading "Vision" [level=3] [ref=e103]
+              - generic [ref=e105]:
+                - generic [ref=e107]: Make the product feel inevitable.
+                - generic [ref=e109]: When users land, they shouldn’t hesitate — they should move.
+                - generic [ref=e111]: I design flows that reach the 'aha' moment fast.
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: "02"
+                - heading "Goal" [level=3] [ref=e116]
+              - generic [ref=e118]:
+                - generic [ref=e120]: Fix the moments that decide revenue.
+                - generic [ref=e122]: Onboarding and checkout are where users convert — or leave.
+                - generic [ref=e124]: I remove friction so more users finish.
+            - generic [ref=e125]:
+              - generic [ref=e126]:
+                - generic [ref=e127]: "03"
+                - heading "Craft" [level=3] [ref=e129]
+              - generic [ref=e131]:
+                - generic [ref=e133]: Ship end-to-end solutions.
+                - generic [ref=e135]: Not just screens — full-stack systems that work.
+                - generic [ref=e137]: Clean UI systems + production code that scales.
+            - paragraph [ref=e139]: "Offline: hiking, chasing good light, making tea, overthinking."
+      - generic [ref=e142]:
+        - heading "Services" [level=2] [ref=e144]
+        - generic [ref=e145]:
+          - button "UI/UX Design UX flows, wireframes, high-fidelity UI, design systems in Figma. Focus on onboarding and checkout improvements." [ref=e146] [cursor=pointer]:
+            - img [ref=e148]
+            - heading "UI/UX Design" [level=3] [ref=e150]
+            - paragraph [ref=e151]: UX flows, wireframes, high-fidelity UI, design systems in Figma. Focus on onboarding and checkout improvements.
+          - button "Web Design & Development Responsive websites, scalable web apps, e-commerce, dashboards. Clean architecture + maintainable code." [ref=e152] [cursor=pointer]:
+            - img [ref=e154]
+            - heading "Web Design & Development" [level=3] [ref=e157]
+            - paragraph [ref=e158]: Responsive websites, scalable web apps, e-commerce, dashboards. Clean architecture + maintainable code.
+          - button "Mobile App Development Android + iOS apps with performance and usability in mind." [ref=e159] [cursor=pointer]:
+            - img [ref=e161]
+            - heading "Mobile App Development" [level=3] [ref=e163]
+            - paragraph [ref=e164]: Android + iOS apps with performance and usability in mind.
+      - generic [ref=e171]:
+        - generic [ref=e173]:
+          - generic [ref=e174]: Process
+          - heading "How I Work" [level=2] [ref=e175]:
+            - text: How
+            - text: I Work
+        - generic [ref=e176]:
+          - generic [ref=e178]:
+            - generic [ref=e179]:
+              - generic [ref=e182]: STEP 01 — CONTEXT
+              - heading "Discovery" [level=3] [ref=e183]
+              - paragraph [ref=e184]: Understand goals, users, and what's blocking conversion.
+              - generic [ref=e187]: "Output: funnel map + top friction list."
+            - generic [ref=e190]: Scroll to continue
+          - generic [ref=e191]:
+            - button "Discovery 01" [ref=e193] [cursor=pointer]:
+              - generic: Discovery
+              - generic [ref=e196]: "01"
+            - button "UX Flows 02" [ref=e197] [cursor=pointer]:
+              - generic: UX Flows
+              - generic [ref=e199]: "02"
+            - button "Build 03" [ref=e200] [cursor=pointer]:
+              - generic: Build
+              - generic [ref=e202]: "03"
+            - button "Ship 04" [ref=e203] [cursor=pointer]:
+              - generic: Ship
+              - generic [ref=e205]: "04"
+            - button "Iterate 05" [ref=e206] [cursor=pointer]:
+              - generic: Iterate
+              - generic [ref=e208]: "05"
+            - generic [ref=e209]:
+              - generic [ref=e210]: PHASE
+              - generic [ref=e211]:
+                - generic [ref=e212]: "01"
+                - generic [ref=e213]: /05
+      - generic [ref=e217]:
+        - generic [ref=e219]:
+          - generic [ref=e220]: Capabilities
+          - heading "Skills & Toolbox" [level=2] [ref=e221]:
+            - text: Skills &
+            - text: Toolbox
+          - paragraph [ref=e222]: User-centric digital experiences + scalable, high-performance builds.
+          - generic [ref=e223]:
+            - generic [ref=e226]: Engineering & Design
+            - generic [ref=e229]: Scroll to stack
+        - generic [ref=e232]:
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - generic [ref=e236]: Product Engineering
+              - heading "Web Design & Development" [level=3] [ref=e237]
+              - paragraph [ref=e238]: "\"Shipping scalable web apps, clean UI systems, and production-ready code.\""
+            - generic [ref=e239]:
+              - generic [ref=e240]: Next.js
+              - generic [ref=e241]: React
+              - generic [ref=e242]: TypeScript
+              - generic [ref=e243]: Tailwind CSS
+              - generic [ref=e244]: Node.js
+            - generic [ref=e247]: "01"
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - generic [ref=e251]: Craft & Experience
+              - heading "Mobile App Development" [level=3] [ref=e252]
+              - paragraph [ref=e253]: "\"Crafting fluid, high-end mobile experiences that feel alive and premium.\""
+            - generic [ref=e254]:
+              - generic [ref=e255]: React Native
+              - generic [ref=e256]: Flutter
+              - generic [ref=e257]: Android
+              - generic [ref=e258]: iOS
+            - generic [ref=e261]: "02"
+          - generic [ref=e263]:
+            - generic [ref=e264]:
+              - generic [ref=e265]: Design & Research
+              - heading "UI/UX Design" [level=3] [ref=e266]
+              - paragraph [ref=e267]: "\"Designing user-centric flows and high-fidelity prototypes in Figma.\""
+            - generic [ref=e268]:
+              - generic [ref=e269]: Figma
+              - generic [ref=e270]: Prototyping
+              - generic [ref=e271]: Design Systems
+              - generic [ref=e272]: User Research
+            - generic [ref=e275]: "03"
+      - generic [ref=e276]:
+        - generic:
+          - generic:
+            - generic: Available for projects
+          - generic:
+            - generic:
+              - img
+              - text: 02:19 PM GMT+5:30
+            - button "LET'S TALK" [ref=e277] [cursor=pointer]
+        - generic [ref=e279]:
+          - generic [ref=e280]:
+            - heading "Let's build something that users love." [level=2] [ref=e281]
+            - button "GET IN TOUCH" [ref=e282] [cursor=pointer]:
+              - text: GET IN TOUCH
+              - img [ref=e284]
+          - generic [ref=e287]:
+            - generic [ref=e288]:
+              - paragraph [ref=e289]: Have a project in mind? I'd love to hear about it. Let's create something great together.
+              - generic [ref=e292]: Reply within 24 hours
+            - generic [ref=e293]:
+              - link "Compose email to Vigneshwar" [ref=e294] [cursor=pointer]:
+                - /url: /go/email
+                - img [ref=e296]
+                - generic [ref=e299]: Gmail
+              - link "Chat with Vicky on WhatsApp" [ref=e300] [cursor=pointer]:
+                - /url: /go/whatsapp
+                - img [ref=e302]
+                - generic [ref=e304]: WhatsApp
+              - link "View Vicky's LinkedIn profile" [ref=e305] [cursor=pointer]:
+                - /url: /go/linkedin
+                - img [ref=e307]
+                - generic [ref=e311]: LinkedIn
+  - alert [ref=e312]
+```

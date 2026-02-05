@@ -1,0 +1,31 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] ΓÇ║ tests\rate-limit.spec.ts:99:9 ΓÇ║ Rate Limiting - /api/contact ΓÇ║ should reject invalid payload with 400
+[1A[2K[chromium] ΓÇ║ tests\rate-limit.spec.ts:99:9 ΓÇ║ Rate Limiting - /api/contact ΓÇ║ should reject invalid payload with 400
+[DEBUG] Error body: {
+  ok: [33mfalse[39m,
+  error: [32m'Server configuration error. Please try again later.'[39m
+}
+
+[1A[2K  1) [chromium] ΓÇ║ tests\rate-limit.spec.ts:99:9 ΓÇ║ Rate Limiting - /api/contact ΓÇ║ should reject invalid payload with 400 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m400[39m
+    Received: [31m500[39m
+
+      111 |             console.log('[DEBUG] Error body:', body);
+      112 |         }
+    > 113 |         expect(response.status()).toBe(400);
+          |                                   ^
+      114 |
+      115 |         const body = await response.json();
+      116 |         expect(body.ok).toBe(false);
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\rate-limit.spec.ts:113:35
+
+
+[1A[2K  1 failed
+    [chromium] ΓÇ║ tests\rate-limit.spec.ts:99:9 ΓÇ║ Rate Limiting - /api/contact ΓÇ║ should reject invalid payload with 400 
+
+[36m  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.[39m

@@ -1,0 +1,33 @@
+
+Running 2 tests using 2 workers
+
+[1A[2K[1/2] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:11:5 ΓÇ║ Scroll Integrity: Process Section Pinned Workflow
+[1A[2K[2/2] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps
+[1A[2K[chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps
+
+[DEBUG] Section work has no visible z-10 content
+[1A[2K[DEBUG] Failed at section: work
+
+[1A[2K  1) [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇ
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      65 |                 console.error(`[DEBUG] Section ${id} has no visible z-10 content`);
+      66 |             }
+    > 67 |             expect(hasContent).toBeTruthy();
+         |                                ^
+      68 |         } catch (err) {
+      69 |             console.error(`[DEBUG] Failed at section: ${id}`);
+      70 |             throw err;
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\scroll-integrity.spec.ts:67:32
+
+    Error Context: test-results\scroll-integrity-Scroll-Integrity-No-Background-Only-Gaps-chromium\error-context.md
+
+
+[1A[2K  1 failed
+    [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇΓöÇ
+  1 passed (9.2s)
+
+[36m  Serving HTML report at http://localhost:54066. Press Ctrl+C to quit.[39m

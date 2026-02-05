@@ -1,0 +1,29 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps
+[1A[2K  1) [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇ
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.scrollIntoViewIfNeeded: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('[data-accent="work"]')[22m
+
+
+      54 |
+      55 |     for (const id of sections) {
+    > 56 |         const section = page.locator(`#${id}`);
+         |                       ^
+      57 |         // If the section doesn't exist yet, wait a bit
+      58 |         await expect(section).toBeVisible({ timeout: 10000 });
+      59 |         await section.scrollIntoViewIfNeeded();
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\scroll-integrity.spec.ts:56:23
+
+    Error Context: test-results\scroll-integrity-Scroll-Integrity-No-Background-Only-Gaps-chromium\error-context.md
+
+
+[1A[2K  1 failed
+    [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇΓöÇ
+
+[36m  Serving HTML report at http://localhost:50598. Press Ctrl+C to quit.[39m

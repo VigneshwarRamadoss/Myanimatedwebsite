@@ -1,0 +1,26 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps
+[1A[2K  1) [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇ
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBeTruthy[2m()[22m
+
+    Received: [31mfalse[39m
+
+      61 |         // Ensure section has content rendered
+      62 |         const hasContent = await section.locator('.z-10').first().isVisible();
+    > 63 |         expect(hasContent).toBeTruthy();
+         |                            ^
+      64 |     }
+      65 | });
+      66 |
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\scroll-integrity.spec.ts:63:28
+
+    Error Context: test-results\scroll-integrity-Scroll-Integrity-No-Background-Only-Gaps-chromium\error-context.md
+
+
+[1A[2K  1 failed
+    [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:50:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇΓöÇ
+
+[36m  Serving HTML report at http://localhost:54853. Press Ctrl+C to quit.[39m

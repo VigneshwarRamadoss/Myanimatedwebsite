@@ -1,0 +1,57 @@
+
+Running 2 tests using 2 workers
+
+[1A[2K[1/2] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:11:5 ΓÇ║ Scroll Integrity: Process Section Pinned Workflow
+[1A[2K[2/2] [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps
+[1A[2K  1) [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:11:5 ΓÇ║ Scroll Integrity: Process Section Pinned Workflow 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('text=STEP 05')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('text=STEP 05')[22m
+
+
+      39 |
+      40 |     // 5. Verify Step 05 is reached
+    > 41 |     await expect(page.locator('text=STEP 05')).toBeVisible();
+         |                                                ^
+      42 |
+      43 |     // 6. Verify Skills section enters only after Process narrative
+      44 |     await page.mouse.wheel(0, viewportHeight);
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\scroll-integrity.spec.ts:41:48
+
+    Error Context: test-results\scroll-integrity-Scroll-In-495f4-ess-Section-Pinned-Workflow-chromium\error-context.md
+
+
+[1A[2K  2) [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇ
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.scrollIntoViewIfNeeded: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('[data-accent="work"]')[22m
+
+
+      54 |     for (const id of sections) {
+      55 |         const section = page.locator(`[data-accent="${id}"]`);
+    > 56 |         await section.scrollIntoViewIfNeeded();
+         |                       ^
+      57 |
+      58 |         // Ensure section has content z-indexed correctly
+      59 |         const hasContent = await section.locator('> .relative.z-10').isVisible();
+        at M:\My Creative Portfolio\scrolly-portfolio\tests\scroll-integrity.spec.ts:56:23
+
+    Error Context: test-results\scroll-integrity-Scroll-Integrity-No-Background-Only-Gaps-chromium\error-context.md
+
+
+[1A[2K  2 failed
+    [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:11:5 ΓÇ║ Scroll Integrity: Process Section Pinned Workflow 
+    [chromium] ΓÇ║ tests\scroll-integrity.spec.ts:49:5 ΓÇ║ Scroll Integrity: No Background-Only Gaps ΓöÇΓöÇΓöÇ
+
+[36m  Serving HTML report at http://localhost:62689. Press Ctrl+C to quit.[39m
